@@ -10,9 +10,256 @@
     <p>No tiene nada de malo vivir en el pasado</p>
     <p>El periódico nunca muere</p>
     <img src="assets/kiosko.jpg" loading="lazy" width="500" height="500" 
-    alt="Nuestro Kiosko" title="Kiosko Maldonado"/>
+    alt="Nuestro Kiosko" title="Kiosko Maldonado">
 </header>
 <body>
-    
+    <section>
+<ul>
+    <li>Titulares destacados</li>
+    <li>Un dia como hoy 10 años atras</li>
+    <li>El tiempo hace una semana</li>
+    <li>Noticias con olor a papel</li>
+    <li><a href="https://elpais.com/hemeroteca/" target="_blank" rel="noopener noreferrer">Accede al pasado</a></li>
+</ul>
+<section>
+    <ol>
+        <li><a href="https://elpais.com/" target="_blank" rel="noopener noreferrer">El País</a></li>
+        <li><a href="https://www.elmundo.es/" target="_blank" rel="noopener noreferrer">El Mundo</a></li>
+        <li><a href="https://www.abc.es/" target="_blank" rel="noopener noreferrer">ABC</a></li>
+        <li><a href="https://www.lavanguardia.com/" target="_blank" rel="noopener noreferrer">La Vanguardia</a></li>
+        <li><a href="http://www.marca.com/" target="_blank" rel="noopener noreferrer">Marca</a></li>
+        <li><a href="https://as.com/" target="_blank" rel="noopener noreferrer">AS</a></li>
+    </ol>
+    </section>
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Periódicos</th>
+                <th scope="col">Fecha</th>
+                <th scope="col">Categoria</th>
+                <th scope="col">Precio</th>
+                <th scope="col">Unidades</th>
+                <th scope="col">Acción</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>El País</td>
+                <td>2024-06-10</td>
+                <td>Internacional</td>
+                <td>2.50€</td>
+                <td>10</td>
+                <td><button type="button">Comprar</button></td> 
+            </tr>
+            <tr>
+                <td>El Mundo</td>
+                <td>2024-06-10</td>
+                <td>Nacional</td>
+                <td>2.00€</td>
+                <td>5</td>
+                <td><button type="button">Comprar</button></td>
+            </tr>
+            <tr>
+                <td>ABC</td>
+                <td>2024-06-10</td>
+                <td>Deportes</td>
+                <td>1.50€</td>
+                <td>8</td>
+                <td><button type="button">Comprar</button></td>
+            </tr>
+            <tr>
+                <td>La Vanguardia</td>
+                <td>2024-06-10</td>
+                <td>Cultura</td>
+                <td>2.20€</td>
+                <td>12</td>
+                <td><button type="button">Comprar</button></td>
+            </tr>
+            <tr>
+                <td>Marca</td>
+                <td>2024-06-10</td>
+                <td>Deportes</td>
+                <td>1.80€</td>
+                <td>15</td>
+                <td><button type="button">Comprar</button></td>
+            </tr>
+            <tr>
+                <td>AS</td>
+                <td>2024-06-10</td>
+                <td>Deportes</td>
+                <td>1.70€</td>
+                <td>20</td>
+                <td><button type="button">Comprar</button></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6">Todos nuestros periódicos tinen un minimo de 24 horas de antigüedad </td>
+            </tr>
+    </table>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Datos el Cliente</legend>
+            <p>
+                <label for="nombre">Nombre y apellidos</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </p>
+            <p>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" required>
+            </p>
+            <p> 
+                <label for="FechaDeNacimiento">Fecha de nacimiento</label>
+                <input type="date" id="FechaDeNacimiento" name="FechaDeNacimiento" required>
+            </p>
+            <p>
+                <label for="Contraseña">Contraseña</label>
+                <input type="password" id="Contraseña" name="Contraseña" minLength="8" required>
+            </p>
+        </fieldset>
+        <button type="submit">Enviar reserva</button>
+    </form>
+    <p>
+    <fieldset>
+        <legend>Datos del pedido</legend>
+        <p>
+            <label for="FechaDeRecogida">Fecha de recogida</label>
+            <input type="date" id="FechaDeRecogida" name="FechaDeRecogida" required>
+        </p>
+        <p>
+            <label for="HoraDeRecogida">Hora de recogida</label>
+            <input type="time" id="HoraDeRecogida" name="HoraDeRecogida" required>
+        </p>
+        <p>
+            <label for="Numéro de ejemplares">Número de ejemplares</label>
+            <input type="number" id="Número de ejemplares" name="Numerodeejemplares" min="1" max="10" required>
+        </p>
+        <p>
+         <label for="urgencia">Nivel de urgencia (Sin ninguna prisa - Lo quiero ya):</label>
+      <input type="range" id="urgencia" name="urgencia" min="0" max="100" value="50">
+        </p>  
+    </fieldset>
+    <fieldset>
+        <legend>Tipo de periódico</legend>
+        <p>
+            <input type="radio" id="general" name="tipo_periodico" value="general"  checked required>
+            <label for="general">General</label>
+        </p>
+        <p>
+            <input type="radio" id="economia" name="tipo_periodico" value="economia" required>
+            <label for="economia">Economía</label>
+        </p>
+        <p>
+            <input type="radio" id="deportes" name="tipo_periodico" value="deportes" required>
+            <label for="deportes">Deportes</label>
+        </p>
+        <p>
+            <input type="radio" id="cultura" name="tipo_periodico" value="cultura" required>
+            <label for="cultura">Cultura</label>
+        </p>
+        <p>
+            <input type="radio" id="tecnologia" name="tipo_periodico" value="tecnologia" required>
+            <label for="tecnologia">Tecnología</label>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Extras del pedido</legend>
+        <p>
+            <input type="checkbox" id="Bolsa de papel" name="extras" value="bolsa_papel">
+            <label for="bolsa_papel">Bolsa de papel</label>
+        </p>
+        <p>
+            <input type="checkbox" id="Crucigrama de ayer" name="extras" value="crucigrama_ayer">
+            <label for="crucigrama_ayer">Crucigrama de ayer</label>
+        </p>
+        <p>
+            <input type="checkbox" id="Suplemento dominical atrasado" name="extras" value="suplemento_dominical_atrasado">
+            <label for="suplemento_dominical_atrasado">Suplemento dominical atrasado</label>
+        </p>
+        <p>
+            <input type="checkbox" id="Boligrafo Kiosko Maldonado" name="extras" value="boligrafo_kiosko_maldonado">
+            <label for="boligrafo_kiosko_maldonado">Boligrafo Kiosko Maldonado</label>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Seleccion del periódico</legend>
+        <p>
+            <label for="periodico">Elige un periódico:</label>
+            <select id="periodico" name="periodico_seleccionado" required>
+                <optgroup label="Periódicos nacionales">
+                    <option value="elpais">El País</option>
+                    <option value="elmundo">El Mundo</option>
+                    <option value="abc">ABC</option>
+                    <option value="lavanguardia">La Vanguardia</option>
+                </optgroup>
+                <optgroup label="Periódicos deportivos">
+                    <option value="marca">Marca</option>
+                    <option value="as">AS</option>
+                </optgroup>
+            </select>
+        </p>
+    </fieldset>
+    <fieldset>
+  <legend>Pack de periódicos</legend>
+
+  <p>
+    <label for="pack-nostalgico">Pack nostálgico (selecciona varios):</label>
+    <select id="pack-nostalgico" name="pack_nostalgico" multiple size="4">
+      <option value="edicion-especial">Edición Especial Aniversario</option>
+      <option value="suplemento-historico">Suplemento Histórico Dominical</option>
+      <option value="diario-ayer">El Diario de Ayer</option>
+      <option value="gaceta-nostalgica">La Gaceta Nostálgica</option>
+      <option value="cronicas-siglo">Crónicas del Siglo Pasado</option>
+      <option value="coleccion-clasicos">Colección Clásicos del Kiosko</option>
+    </select>
+  </p>
+</fieldset>
+<fieldset>
+  <legend>Observaciones</legend>
+
+  <p>
+    <label for="instrucciones">Instrucciones para el kiosquero:</label>
+    <textarea id="instrucciones" name="instrucciones" rows="5" maxlength="300" placeholder="Guárdeme el periódico debajo del mostrador. 
+No quiero que nadie descubra que todavía no sé lo que pasó ayer."></textarea>
+  </p>
+</fieldset>
+<form action="#" method="post" enctype="multipart/form-data">
+  <fieldset>
+    <legend>Adjuntar documentación</legend>
+
+    <p>
+      <label for="documentos">Selecciona tus archivos (PDF, JPG, PNG):</label>
+      <input type="file" id="documentos" name="documentos[]" accept=".pdf,.jpg,.jpeg,.png" multiple>
+    </p>
+     <button type="submit">Enviar archivos</button>
+  </fieldset>
+    </p>
+    </form>
+ <section>
+    <form action="#" method="post" enctype="multipart/form-data">
+  <fieldset>
+    <legend>Preparación del pedido</legend>
+
+  <p>
+    <label for="barra-progreso">Progreso del pedido (40%):</label>
+    <progress id="barra-progreso" value="40" max="100">40%</progress>
+  </p>
+</fieldset>
+</form>
 </body>
+<footer>
+    <fieldset>
+  <legend>Por ultimo</legend>
+
+  <p>
+    <button type="submit">Realizar pedido</button>
+    <button type="reset">Limpiar formulario</button>
+    <button type="button">Calcular precio</button>
+  </p>
+</fieldset>
+</footer>
 </html>
