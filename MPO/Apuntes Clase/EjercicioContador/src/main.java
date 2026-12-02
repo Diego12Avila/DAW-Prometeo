@@ -17,7 +17,7 @@ public class main {
 
         System.out.println(c1.getCont());
 
-        c1.decementar();
+        c1.decrementar();
 
         System.out.println(c1.getCont());
 
@@ -25,7 +25,7 @@ public class main {
 
         c2.incrementar();
         System.out.println(c2.getCont());
-        c2.decementar();
+        c2.decrementar();
         System.out.println(c2.getCont());
 
 

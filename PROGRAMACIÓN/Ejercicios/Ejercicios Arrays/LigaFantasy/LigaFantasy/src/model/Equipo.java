@@ -1,5 +1,6 @@
 package model;
 
+import java.lang.foreign.StructLayout;
 import java.util.ArrayList;
 
 public class Equipo {
@@ -25,7 +26,7 @@ public class Equipo {
         // this.puntos = 0;
         this.presupuesto = presupuesto;
         this.plantilla = new ArrayList<>();
-        this.puntos = puntos;
+        this.puntos = 0;
         // this.plantilla = plantilla;
     }
 
@@ -37,31 +38,37 @@ public class Equipo {
     }
 
     // fichar jugadores
-    public void ficharJugador(Jugador jugador) {
+    public boolean ficharJugador(Jugador jugador) {
         // no mas de 3 jugadores por plantilla
         // presupuesto suficiente
         if (plantilla.size() < 3 && presupuesto >= jugador.getPrecio()) {
             this.plantilla.add(jugador);
             presupuesto -= jugador.getPrecio();
             System.out.println("Jugador fichado!!!");
-        } else {
-            System.out.println("No se puede dar el fichaje");
+            return true;
         }
+            System.out.println("No se puede dar el fichaje");
+            return false;
     }
-    public void venderJugador(int id){
+
+    public Jugador venderJugador(int id){
         // buscar!
         Jugador jugador = buscarJugador(id);
         if(jugador!=null){
             presupuesto += jugador.getPrecio();
             plantilla.remove(jugador);
             System.out.printf("%s vendido correctamente",jugador.getNombre());
-        } else {
-            System.out.println("No se puede vender, no esta en plantilla");
+            return jugador;
         }
+            System.out.println("No se puede vender, no esta en plantilla");
+        return null;
     }
 
     public void mostrarDatos(){
         System.out.println("nombre = " + nombre+" presupuesto = " + presupuesto + " puntos= "+puntos);
+       /* for(Jugador item : plantilla){
+            item.mostrarDatos();
+        }*/
     }
 
     public void mostrarPlantilla(){
@@ -92,7 +99,7 @@ public class Equipo {
     }
 
     public void setPuntos(int puntos) {
-        this.puntos = puntos;
+        this.puntos = 0;
     }
 
     public int getPresupuesto() {
