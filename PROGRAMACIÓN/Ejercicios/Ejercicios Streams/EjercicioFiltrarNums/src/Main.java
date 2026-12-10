@@ -11,7 +11,7 @@ public class Main {
 
         System.out.println("Numeros originales :" + listaNumeros);
 
-        List<Integer> numerosPares = listaNumeros.stream().filter(n -> n % 2 == 0).collect(Collectors.toList());
+        List<Integer> numerosPares = listaNumeros.stream().filter(item -> item % 2 == 0).collect(Collectors.toList());
 
         System.out.println("Numeros pares : " + numerosPares);
 
